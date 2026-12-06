@@ -1,6 +1,9 @@
 # Aideon AI
 
-![Aideon AI logo](static/logo-horizontal.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="static/logo-horizontal-dark.png">
+  <img alt="Aideon AI logo" src="static/logo-horizontal.png">
+</picture>
 
 Aideon AI builds software for organisations that need to see how strategy, capability, execution,
 technology, and change connect over time.
